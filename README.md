@@ -1,6 +1,6 @@
 <div align="center">
 
-***I'm not very fond of abstractions.*** *I'm not a **vibe&nbsp;coder**.*
+***I'm not very fond of abstractions.*** 
 
 <sub>**LINUX** · **EMBEDDED&nbsp;SYSTEMS** · **BARE&#8209;METAL** · **SAFETY&#8209;CRITICAL** · **SYSTEMS&nbsp;PROGRAMMING** · *FRAMEBUFFER&nbsp;GRAPHICS* · *PHYSICS* · *MATHEMATICS* · *MINIMALISM*</sub>
 
