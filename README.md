@@ -1,86 +1,72 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,20:0f172a,50:111827,100:020617&height=200&section=header&text=aquamarine3006&fontSize=36&fontColor=38bdf8&fontAlignY=40&desc=low-level%20systems%20%E2%80%A2%20linux%20%E2%80%A2%20c%20%E2%80%A2%20architecture&descSize=14&descAlignY=65&descColor=94a3b8&animation=fadeIn" />
-</p>
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=close+to+the+hardware.;Writing+C+since+before+it+was+cool+again.;Physics+%2B+Math+%2B+Code+%3D+Understanding+reality.;Low-level+by+choice%2C+not+by+accident.)](https://git.io/typing-svg)
+***I'm not fond of abstractions.*** *I'm not a **vibe coder**.*
+
+<sub>**LINUX** · **EMBEDDED SYSTEMS** · **BARE-METAL** · **SAFETY-CRITICAL** · **SYSTEMS PROGRAMMING** · *PHYSICS* · *MATHEMATICS* · *MINIMALISM*</sub>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/C++-161b22?style=for-the-badge&logo=cplusplus&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/ARM%20Assembly-161b22?style=for-the-badge&logo=arm&logoColor=FFB300" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/STM32-161b22?style=for-the-badge&logo=stmicroelectronics&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/ARM-161b22?style=for-the-badge&logo=arm&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/ARM%20Cortex--M-161b22?style=for-the-badge&logo=arm&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/RISC--V-161b22?style=for-the-badge&logo=riscv&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Arduino-161b22?style=for-the-badge&logo=arduino&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Raspberry%20Pi-161b22?style=for-the-badge&logo=raspberrypi&logoColor=FFB300" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/GCC-161b22?style=for-the-badge&logo=gnu&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Make-161b22?style=for-the-badge&logo=gnu&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/GDB-161b22?style=for-the-badge&logo=gnu&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/OpenOCD-161b22?style=for-the-badge&logo=arm&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/QEMU-161b22?style=for-the-badge&logo=qemu&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Keil-161b22?style=for-the-badge&logo=armkeil&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/STM32Cube-161b22?style=for-the-badge&logo=stmicroelectronics&logoColor=FFB300" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/FreeRTOS-161b22?style=for-the-badge&logo=freertos&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/AAPCS-161b22?style=for-the-badge&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/State%20Machines-161b22?style=for-the-badge&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Scheduling-161b22?style=for-the-badge&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Event--Driven%20Programming-161b22?style=for-the-badge&logoColor=FFB300" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/SDL-161b22?style=for-the-badge&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/X11-161b22?style=for-the-badge&logo=xdotorg&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Embedded%20Graphics-161b22?style=for-the-badge&logoColor=FFB300" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Bash-161b22?style=for-the-badge&logo=gnubash&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Zsh-161b22?style=for-the-badge&logo=zsh&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Nix-161b22?style=for-the-badge&logo=nixos&logoColor=FFB300" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Arch-161b22?style=for-the-badge&logo=archlinux&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Gentoo-161b22?style=for-the-badge&logo=gentoo&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/NixOS-161b22?style=for-the-badge&logo=nixos&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Guix-161b22?style=for-the-badge&logo=gnu&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Void-161b22?style=for-the-badge&logo=voidlinux&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Debian-161b22?style=for-the-badge&logo=debian&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/Fedora-161b22?style=for-the-badge&logo=fedora&logoColor=FFB300" />
+<img src="https://img.shields.io/badge/LFS%20%2F%20BLFS-161b22?style=for-the-badge&logo=linux&logoColor=FFB300" />
+
+<br><br>
 
 </div>
-
-```console
-aquamarine@arch ~ $ whoami
-──────────────────────────────────────────────────
-  Role      : Systems & Low-Level Engineer
-  Focus     : C, Linux internals, embedded systems
-  OS        : Arch/gentoo Linux [btw]
-  Shell     : bash + tmux
-  Editor    : vim
-  Philosophy: Know before abstraction
-──────────────────────────────────────────────────
-
-aquamarine@arch ~ $ cat interests.txt
-  ► Low-level programming & system internals
-  ► Physics — understanding *why* things work
-  ► Embedded hardware (RPi, Arduino)
-  ► Open source contribution
-  ► Numerical computing & scientific Python / ML
-
-aquamarine@arch ~ $ █
-```
-<br>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=1000&pause=10000&color=38BDF8&center=true&vCenter=true&width=600&lines=Tools+I'm+comfortable+working+with)](https://git.io/typing-svg)
-
-</div>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c" width="48"/>
-<img src="https://skillicons.dev/icons?i=cpp" width="48"/>
-<img src="https://skillicons.dev/icons?i=rust" width="48"/>
-<img src="https://skillicons.dev/icons?i=python" width="48"/>
-<img src="https://skillicons.dev/icons?i=bash" width="48"/>
-<img src="https://skillicons.dev/icons?i=linux" width="48"/>
-<img src="https://skillicons.dev/icons?i=docker" width="48"/>
-<img src="https://skillicons.dev/icons?i=git" width="48"/>
-<img src="https://skillicons.dev/icons?i=sqlite" width="48"/>
-<img src="https://skillicons.dev/icons?i=arduino" width="48"/>
-<img src="https://skillicons.dev/icons?i=pytorch" width="48"/>
-<img src="https://cdn.simpleicons.org/numpy/58a6ff" width="48"/>
-<img src="https://cdn.simpleicons.org/scipy/58a6ff" width="48"/>
-<img src="https://cdn.simpleicons.org/pandas/58a6ff" width="48"/>
-<img src="https://cdn.simpleicons.org/raspberrypi/58a6ff" width="48"/>
-<img src="https://cdn.simpleicons.org/assemblyscript/58a6ff" width="48"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aquamarine3006&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=f97316&area=true&hide_border=true&cache_bust=1" />
-
-<img src="https://streak-stats.demolab.com?user=aquamarine3006&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=f97316&currStreakLabel=38bdf8&sideLabels=8b949e&dates=6b7280&stroke=1f2937&t=20260415" />
-
-</div>
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=aquamarine3006&color=38bdf8&style=flat-square&label=profile%20views)
 
 <p align="center">
-  <img src="https://i.gifer.com/Z5cP.gif" width="35"/>
-  <img src="https://i.gifer.com/yy3.gif" width="150"/>
-  <img src="https://i.gifer.com/Z5cP.gif" width="35"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6A00,100:FFB300&height=70&section=footer" />
 </p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:38bdf8&height=100&section=footer" />
-</p>
-
-</div>
-
-
